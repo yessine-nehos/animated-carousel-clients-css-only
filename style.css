@@ -1,0 +1,40 @@
+/* ==========================================================================
+   Clients Section
+   ========================================================================== */
+.clients-section {
+    padding: 6rem 0;
+    background-color: var(--color-primary);
+    overflow: hidden;
+}
+
+.clients-slider {
+    position: relative;
+    width: 100%;
+    margin: 3rem auto 0;
+}
+
+.clients-track {
+    display: flex;
+    width: calc(200px * 10);
+    animation: scroll 30s linear infinite;
+    gap: 4rem;
+    align-items: center;
+}
+
+.clients-track img {
+    height: 40px;
+    object-fit: contain;
+    filter: grayscale(100%) brightness(200%);
+    opacity: 0.5;
+    transition: var(--transition-base);
+}
+
+.clients-track img:hover {
+    filter: none;
+    opacity: 1;
+}
+
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(calc(-200px * 5)); }
+}
